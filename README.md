@@ -2,10 +2,14 @@
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
 <td width="15" valign="top" align="center">
-<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
 </td>
 
 <td valign="top">
@@ -13,7 +17,7 @@
 <h1 align="center"><code>HISTORY 101_</code></h1>
 
 <p align="center">
-<img src="history_101_smooth_realistic_fire_1280x400.gif" width="100%" alt="HISTORY 101 banner">
+<img src="./history_101_smooth_realistic_fire_1280x400.gif" width="100%" alt="HISTORY 101 banner">
 </p>
 
 <p align="center">
@@ -30,8 +34,10 @@
 
 <blockquote>
 <p><strong>⚠️ ЦЕ НЕ МОЯ ОФІЦІЙНА СТОРІНКА.</strong></p>
-<p>This is an unofficial personal project.<br>
-No official affiliation is claimed.</p>
+<p>
+This is an unofficial personal project.<br>
+No official affiliation is claimed.
+</p>
 </blockquote>
 
 <hr>
@@ -165,19 +171,19 @@ No official affiliation is claimed.</p>
 <h3><code>03.1 — ANIMATION / 001</code></h3>
 
 <p align="center">
-<img src="archive_01.gif" width="85%" alt="Archive animation 001">
+<img src="./archive_01.gif" width="85%" alt="Archive animation 001">
 </p>
 
 <h3><code>03.2 — ANIMATION / 002</code></h3>
 
 <p align="center">
-<img src="archive_02.gif" width="85%" alt="Archive animation 002">
+<img src="./archive_02.gif" width="85%" alt="Archive animation 002">
 </p>
 
 <h3><code>03.3 — PHOTO ARCHIVE</code></h3>
 
 <p align="center">
-<img src="archive_photo.jpg" width="85%" alt="Archive photograph">
+<img src="./archive_photo.jpg" width="85%" alt="Archive photograph">
 </p>
 
 <hr>
@@ -230,10 +236,14 @@ No official affiliation is claimed.</p>
 </td>
 
 <td width="15" valign="top" align="center">
-<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
 </td>
 </tr>
 </table>
