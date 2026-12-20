@@ -41,7 +41,7 @@ No official affiliation is claimed.
 
 <p>Тут історія зустрічається з літературою, минуле — із сучасністю, а серйозні теми іноді отримують не зовсім серйозне оформлення.</p>
 
-<p align="center"><strong>Read. Think. Question.</strong></p>
+<p align="center"><strong>Read. Think.</strong></p>
 
 <hr>
 
