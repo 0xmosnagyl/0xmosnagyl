@@ -1,14 +1,29 @@
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td width="15" valign="top" align="center">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<td valign="top" align="center">
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine">
 </td>
 
 <td valign="top">
@@ -148,7 +163,7 @@ No official affiliation is claimed.
 <h2><code>03 / DISCLAIMER</code></h2>
 
 <blockquote>
-<p><strong>ВАЖЛИВО: ЦЕ НЕ ОФІЦІЙНИЙ ПРОЄКТ.</strong></p>
+<p><strong>ВАЖЛИВО: ЦЕ НЕ ОФІЦІЙНИЙ ПРОЄКТ</strong></p>
 </blockquote>
 
 <p>Ця сторінка створена виключно в особистих, іронічних та розважальних цілях.</p>
@@ -157,9 +172,9 @@ No official affiliation is claimed.
 
 <p>Проєкт не є офіційним історичним, академічним, державним чи будь-яким іншим інституційним ресурсом.</p>
 
-<p>Наведені цитати та літературні твори представлені в контексті особистого архіву. Їхнє розміщення не означає автоматичної підтримки всіх висловлювань.</p>
+<p>Наведені цитати та літературні твори представлені в контексті особистого світогляду автора. Їхнє розміщення завжди означає автоматичну підтримку всіх висловлювань.</p>
 
-<p><strong>Не сприймайте цей проєкт надто серйозно.</strong></p>
+<p><strong>Ця сторінка створена чисто для душі — без жодних серйозних амбіцій.</strong></p>
 
 <hr>
 
@@ -173,15 +188,30 @@ No official affiliation is claimed.
 
 </td>
 
-<td width="15" valign="top" align="center">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
-<img src="./ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<td valign="top" align="center">
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine"><br>
+<img src="./Flag_of_Ukraine_(vertical).svg.webp" width="70" alt="Ukraine">
 </td>
 </tr>
 </table>
