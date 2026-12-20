@@ -1,4 +1,3 @@
-
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
 <td width="15" valign="top" align="center">
@@ -14,20 +13,12 @@
 
 <td valign="top">
 
-<h1 align="center"><code>HISTORY 101_</code></h1>
-
 <p align="center">
 <img src="./history_101_smooth_realistic_fire_1280x400.gif" width="100%" alt="HISTORY 101 banner">
 </p>
 
 <p align="center">
-<code>HISTORICAL ARCHIVE / CULTURE / LITERATURE / SATIRE</code>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/STATUS-UNOFFICIAL-39ff65?style=flat-square&labelColor=101810">
-<img src="https://img.shields.io/badge/MODE-ARCHIVE-39ff65?style=flat-square&labelColor=101810">
-<img src="https://img.shields.io/badge/BUILD-101-39ff65?style=flat-square&labelColor=101810">
+<strong><code>GLORY TO UKRAINE</code></strong>
 </p>
 
 <hr>
@@ -43,18 +34,6 @@ No official affiliation is claimed.
 <hr>
 
 <h2><code>01 / ABOUT</code></h2>
-
-<pre>
-&gt; initializing history_101...
-&gt; loading historical references...
-&gt; loading literature...
-&gt; loading cultural archive...
-&gt; system successfully initialized.
-
-[STATUS] ONLINE
-[ACCESS] PUBLIC
-[MODE] SATIRICAL ARCHIVE
-</pre>
 
 <p>Ласкаво просимо до <strong>HISTORY 101</strong>.</p>
 
@@ -160,54 +139,13 @@ No official affiliation is claimed.
 
 <hr>
 
-<h2><code>03 / VISUAL ARCHIVE</code></h2>
-
-<pre>
-&gt; accessing visual database...
-&gt; loading media files...
-&gt; visual archive initialized.
-</pre>
-
-<h3><code>03.1 — ANIMATION / 001</code></h3>
-
 <p align="center">
-<img src="./archive_01.gif" width="85%" alt="Archive animation 001">
-</p>
-
-<h3><code>03.2 — ANIMATION / 002</code></h3>
-
-<p align="center">
-<img src="./archive_02.gif" width="85%" alt="Archive animation 002">
-</p>
-
-<h3><code>03.3 — PHOTO ARCHIVE</code></h3>
-
-<p align="center">
-<img src="./archive_photo.jpg" width="85%" alt="Archive photograph">
+<strong>🔥 РУССКИЙ КРЫМСКИЙ МОСТ, ИДИ НАХ*Й! 🔥</strong>
 </p>
 
 <hr>
 
-<h2><code>04 / SYSTEM INFORMATION</code></h2>
-
-<pre>
-+----------------------------------+
-|          HISTORY 101             |
-+----------------------------------+
-| ARCHIVE STATUS      : ONLINE     |
-| HISTORICAL DATA     : LOADED     |
-| LITERATURE          : LOADED     |
-| VISUAL DATABASE     : ACTIVE     |
-| SATIRICAL MODULE    : ENABLED    |
-| OFFICIAL AFFILIATION: NONE       |
-+----------------------------------+
-
-&gt; all systems operational.
-</pre>
-
-<hr>
-
-<h2><code>05 / DISCLAIMER</code></h2>
+<h2><code>03 / DISCLAIMER</code></h2>
 
 <blockquote>
 <p><strong>ВАЖЛИВО: ЦЕ НЕ ОФІЦІЙНИЙ ПРОЄКТ.</strong></p>
@@ -226,7 +164,7 @@ No official affiliation is claimed.
 <hr>
 
 <p align="center">
-<code>HISTORY 101_ · UNOFFICIAL PROJECT · 2027</code>
+<strong><code>HISTORY 101_ · GLORY TO HEROES!</code></strong>
 </p>
 
 <p align="center">
