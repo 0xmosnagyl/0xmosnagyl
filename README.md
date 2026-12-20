@@ -1,171 +1,190 @@
 
-# `HISTORY 101_`
-
-<table width="100%" border="0">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td width="3%" align="center" valign="middle">
-<img src="ukrainian_hacker_glitch_15x1200.gif" width="15" height="400" alt="Left glitch">
+<td width="15" valign="top" align="center">
+<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
 </td>
-<td width="94%" align="center" valign="middle">
+
+<td valign="top">
+
+<h1 align="center"><code>HISTORY 101_</code></h1>
+
+<p align="center">
 <img src="history_101_smooth_realistic_fire_1280x400.gif" width="100%" alt="HISTORY 101 banner">
-</td>
-<td width="3%" align="center" valign="middle">
-<img src="ukrainian_hacker_glitch_15x1200.gif" width="15" height="400" alt="Right glitch">
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <code>HISTORICAL ARCHIVE / CULTURE / LITERATURE / SATIRE</code>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-UNOFFICIAL-39ff65?style=flat-square&labelColor=101810">
-  <img src="https://img.shields.io/badge/MODE-ARCHIVE-39ff65?style=flat-square&labelColor=101810">
-  <img src="https://img.shields.io/badge/BUILD-101-39ff65?style=flat-square&labelColor=101810">
+<code>HISTORICAL ARCHIVE / CULTURE / LITERATURE / SATIRE</code>
 </p>
 
----
+<p align="center">
+<img src="https://img.shields.io/badge/STATUS-UNOFFICIAL-39ff65?style=flat-square&labelColor=101810">
+<img src="https://img.shields.io/badge/MODE-ARCHIVE-39ff65?style=flat-square&labelColor=101810">
+<img src="https://img.shields.io/badge/BUILD-101-39ff65?style=flat-square&labelColor=101810">
+</p>
 
-> [!WARNING]
-> **ЦЕ НЕ МОЯ ОФІЦІЙНА СТОРІНКА.**
->
-> This is an unofficial personal project.
-> No official affiliation is claimed.
+<hr>
 
----
+<blockquote>
+<p><strong>⚠️ ЦЕ НЕ МОЯ ОФІЦІЙНА СТОРІНКА.</strong></p>
+<p>This is an unofficial personal project.<br>
+No official affiliation is claimed.</p>
+</blockquote>
 
-## `01 / ABOUT`
+<hr>
 
-```text
-> initializing history_101...
-> loading historical references...
-> loading literature...
-> loading cultural archive...
-> system successfully initialized.
+<h2><code>01 / ABOUT</code></h2>
+
+<pre>
+&gt; initializing history_101...
+&gt; loading historical references...
+&gt; loading literature...
+&gt; loading cultural archive...
+&gt; system successfully initialized.
 
 [STATUS] ONLINE
 [ACCESS] PUBLIC
 [MODE] SATIRICAL ARCHIVE
-```
+</pre>
 
-Ласкаво просимо до **HISTORY 101**.
+<p>Ласкаво просимо до <strong>HISTORY 101</strong>.</p>
 
-Невеликий цифровий архів історичних текстів, літератури, культурних спостережень та іронічних нотаток.
+<p>Невеликий цифровий архів історичних текстів, літератури, культурних спостережень та іронічних нотаток.</p>
 
-Тут історія зустрічається з літературою, минуле — із сучасністю, а серйозні теми іноді отримують не зовсім серйозне оформлення.
+<p>Тут історія зустрічається з літературою, минуле — із сучасністю, а серйозні теми іноді отримують не зовсім серйозне оформлення.</p>
 
-**Read. Think. Question.**
+<p align="center"><strong>Read. Think. Question.</strong></p>
 
----
+<hr>
 
-## `02 / HISTORICAL REFERENCES`
+<h2><code>02 / HISTORICAL REFERENCES</code></h2>
 
-### `02.1 — Костянтин Ушинський`
+<h3><code>02.1 — Костянтин Ушинський</code></h3>
 
 <details>
-<summary><b>OPEN ARCHIVE / 001</b></summary>
+<summary><strong>OPEN ARCHIVE / 001</strong></summary>
 
-«Какая поразительная разница между обитателем северных или средних губерний России и жителем Малороссии! Там — хмурая природа, грязные, закопченные, курные избы, бедность, вечная нужда и какая-то тупая, безнадежная покорность судьбе. Мужик угрюм, недоверчив, груб в обращении, часто склонен к пьянству, в котором ищет забвения от своей тяжелой, беспросветной доли.
+<p>«Какая поразительная разница между обитателем северных или средних губерний России и жителем Малороссии! Там — хмурая природа, грязные, закопченные, курные избы, бедность, вечная нужда и какая-то тупая, безнадежная покорность судьбе. Мужик угрюм, недоверчив, груб в обращении, часто склонен к пьянству, в котором ищет забвения от своей тяжелой, беспросветной доли.</p>
 
-Посмотрите же на Малороссию: беленькие хаты, утопающие в вишневых садах, чистота, опрятность, любовь к песне, к шутке, чувство собственного достоинства даже у простого крестьянина...»
+<p>Посмотрите же на Малороссию: беленькие хаты, утопающие в вишневых садах, чистота, опрятность, любовь к песне, к шутке, чувство собственного достоинства даже у простого крестьянина...»</p>
 
 </details>
 
-### `02.2 — Пётр Вяземский / «Русский бог»`
+<h3><code>02.2 — Пётр Вяземский / «Русский бог»</code></h3>
 
 <details>
-<summary><b>OPEN ARCHIVE / 002</b></summary>
+<summary><strong>OPEN ARCHIVE / 002</strong></summary>
 
-Нужно ль вам истолкованье,  
-Что такое русский бог?  
-Вот его вам начертанье,  
+<p>
+Нужно ль вам истолкованье,<br>
+Что такое русский бог?<br>
+Вот его вам начертанье,<br>
 Сколько я заметить мог.
+</p>
 
-Бог метелей, бог ухабов,  
-Бог мучительных дорог,  
-Станций — тараканьих штабов,  
+<p>
+Бог метелей, бог ухабов,<br>
+Бог мучительных дорог,<br>
+Станций — тараканьих штабов,<br>
 Вот он, вот он русский бог.
+</p>
 
-Бог голодных, бог холодных,  
-Нищих вдоль и поперек,  
-Бог имений недоходных,  
+<p>
+Бог голодных, бог холодных,<br>
+Нищих вдоль и поперек,<br>
+Бог имений недоходных,<br>
 Вот он, вот он русский бог.
+</p>
 
-Бог грудей и жоп отвислых,  
-Бог лаптей и пухлых ног,  
-Горьких лиц и сливок кислых,  
+<p>
+Бог грудей и жоп отвислых,<br>
+Бог лаптей и пухлых ног,<br>
+Горьких лиц и сливок кислых,<br>
 Вот он, вот он русский бог.
+</p>
 
-Бог наливок, бог рассолов,  
-Душ, приставленных в залог,  
-Бригадирш обоих полов,  
+<p>
+Бог наливок, бог рассолов,<br>
+Душ, приставленных в залог,<br>
+Бригадирш обоих полов,<br>
 Вот он, вот он русский бог.
+</p>
 
-Бог всех с Аннами на шеях,  
-Бог дворовых без сапог,  
-Бар в санях при двух лакеях,  
+<p>
+Бог всех с Аннами на шеях,<br>
+Бог дворовых без сапог,<br>
+Бар в санях при двух лакеях,<br>
 Вот он, вот он русский бог.
+</p>
 
-К глупым полон благодати,  
-К умным беспощадно строг,  
-Бог всего, что есть некстати,  
+<p>
+К глупым полон благодати,<br>
+К умным беспощадно строг,<br>
+Бог всего, что есть некстати,<br>
 Вот он, вот он русский бог.
+</p>
 
-Бог всего, что из границы,  
-Не к лицу, не под итог,  
-Бог по ужине горчицы,  
+<p>
+Бог всего, что из границы,<br>
+Не к лицу, не под итог,<br>
+Бог по ужине горчицы,<br>
 Вот он, вот он русский бог.
+</p>
 
-Бог бродяжных иноземцев,  
-К нам зашедших за порог,  
-Бог в особенности немцев,  
+<p>
+Бог бродяжных иноземцев,<br>
+К нам зашедших за порог,<br>
+Бог в особенности немцев,<br>
 Вот он, вот он русский бог.
+</p>
 
 </details>
 
-### `02.3 — Микола Костомаров`
+<h3><code>02.3 — Микола Костомаров</code></h3>
 
 <details>
-<summary><b>OPEN ARCHIVE / 003</b></summary>
+<summary><strong>OPEN ARCHIVE / 003</strong></summary>
 
-«Внешние отличия найти не трудно. Стоит поставить изображения Великороссиянина и Южнорусса рядом в их костюме, с их поступью, с их наружным видом; потом описать образ домашней жизни того и другого, их домашние обычаи, обряды, приемы хозяйства, наконец изложить сущность их наречия. Но все это будет выражением того, что скрывается в глубине души; последнее служит источником являемого внешним миром. Вот эту-то духовную сущность надобно нам разъяснить и определить, ибо только она может показать, чего следует нам надеяться от литературного развития той русской народности, которая теперь вступает в права свои. Без всякого сомнения, географическое положение было первым поводом различия народностей вообще.»
+<p>«Внешние отличия найти не трудно. Стоит поставить изображения Великороссиянина и Южнорусса рядом в их костюме, с их поступью, с их наружным видом; потом описать образ домашней жизни того и другого, их домашние обычаи, обряды, приемы хозяйства, наконец изложить сущность их наречия. Но все это будет выражением того, что скрывается в глубине души; последнее служит источником являемого внешним миром. Вот эту-то духовную сущность надобно нам разъяснить и определить, ибо только она может показать, чего следует нам надеяться от литературного развития той русской народности, которая теперь вступает в права свои. Без всякого сомнения, географическое положение было первым поводом различия народностей вообще.»</p>
 
 </details>
 
----
+<hr>
 
-## `03 / VISUAL ARCHIVE`
+<h2><code>03 / VISUAL ARCHIVE</code></h2>
 
-```text
-> accessing visual database...
-> loading media files...
-> visual archive initialized.
-```
+<pre>
+&gt; accessing visual database...
+&gt; loading media files...
+&gt; visual archive initialized.
+</pre>
 
-### `03.1 — ANIMATION / 001`
-
-<p align="center">
-  <img src="archive_01.gif" width="85%" alt="Archive animation 001">
-</p>
-
-### `03.2 — ANIMATION / 002`
+<h3><code>03.1 — ANIMATION / 001</code></h3>
 
 <p align="center">
-  <img src="archive_02.gif" width="85%" alt="Archive animation 002">
+<img src="archive_01.gif" width="85%" alt="Archive animation 001">
 </p>
 
-### `03.3 — PHOTO ARCHIVE`
+<h3><code>03.2 — ANIMATION / 002</code></h3>
 
 <p align="center">
-  <img src="archive_photo.jpg" width="85%" alt="Archive photograph">
+<img src="archive_02.gif" width="85%" alt="Archive animation 002">
 </p>
 
----
+<h3><code>03.3 — PHOTO ARCHIVE</code></h3>
 
-## `04 / SYSTEM INFORMATION`
+<p align="center">
+<img src="archive_photo.jpg" width="85%" alt="Archive photograph">
+</p>
 
-```text
+<hr>
+
+<h2><code>04 / SYSTEM INFORMATION</code></h2>
+
+<pre>
 +----------------------------------+
 |          HISTORY 101             |
 +----------------------------------+
@@ -177,36 +196,44 @@
 | OFFICIAL AFFILIATION: NONE       |
 +----------------------------------+
 
-> all systems operational.
-```
+&gt; all systems operational.
+</pre>
 
----
+<hr>
 
-## `05 / DISCLAIMER`
+<h2><code>05 / DISCLAIMER</code></h2>
 
-**ВАЖЛИВО: ЦЕ НЕ ОФІЦІЙНИЙ ПРОЄКТ.**
+<blockquote>
+<p><strong>ВАЖЛИВО: ЦЕ НЕ ОФІЦІЙНИЙ ПРОЄКТ.</strong></p>
+</blockquote>
 
-Ця сторінка створена виключно в особистих, іронічних та розважальних цілях.
+<p>Ця сторінка створена виключно в особистих, іронічних та розважальних цілях.</p>
 
-Усі жарти, сарказм, провокації, інтерпретації та авторські коментарі є частиною задуму.
+<p>Усі жарти, сарказм, провокації, інтерпретації та авторські коментарі є частиною задуму.</p>
 
-Проєкт не є офіційним історичним, академічним, державним чи будь-яким іншим інституційним ресурсом.
+<p>Проєкт не є офіційним історичним, академічним, державним чи будь-яким іншим інституційним ресурсом.</p>
 
-Наведені цитати та літературні твори представлені в контексті особистого архіву. Їхнє розміщення не означає автоматичної підтримки всіх висловлювань.
+<p>Наведені цитати та літературні твори представлені в контексті особистого архіву. Їхнє розміщення не означає автоматичної підтримки всіх висловлювань.</p>
 
-**Не сприймайте цей проєкт надто серйозно.**
+<p><strong>Не сприймайте цей проєкт надто серйозно.</strong></p>
 
-```text
-> thank you for visiting.
-> stay curious.
-> question everything.
-> exit(0);
-```
+<hr>
 
 <p align="center">
-  <code>HISTORY 101_ · UNOFFICIAL PROJECT · 2027</code>
+<code>HISTORY 101_ · UNOFFICIAL PROJECT · 2027</code>
 </p>
 
 <p align="center">
-  <sub>Made for educational, satirical and entertainment purposes.</sub>
+<sub>Made for educational, satirical and entertainment purposes.</sub>
 </p>
+
+</td>
+
+<td width="15" valign="top" align="center">
+<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+<img src="ukrainian_flag_stripe_15x1200.png" width="15" height="1200" alt="Ukraine">
+</td>
+</tr>
+</table>
