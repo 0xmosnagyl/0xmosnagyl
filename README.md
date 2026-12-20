@@ -174,6 +174,11 @@ No official affiliation is claimed.
 
 <p align="center">
 <sub>Made for educational, satirical and entertainment purposes.</sub>
+</p> 
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=0xmosnagyl&label=VISITORS&color=1f2937&style=flat-square" alt="Visitors">
+  <img src="https://img.shields.io/badge/ARCHIVE-HISTORY%20101-2c3e50?style=flat-square" alt="History 101">
 </p>
 
 </td>
